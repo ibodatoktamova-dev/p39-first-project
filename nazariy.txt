@@ -6,5 +6,12 @@ git hub:
 
 git       -> service (git commandalarning to'plami)
 git hub   -> joy    (web platforma)
+git ignore file - ma'lum bir kerakli files ni git hub ga joylamaslik uchun kerak
+hhhhhhhh
+
+ggggggg
+
+yyyyyyy
+
 
 
