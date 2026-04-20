@@ -1,0 +1,10 @@
+git hub:
+    bu projectlarni saqlab turuvchi joy
+    bu jamoa bo'lib ishlashni osonlashtiradigan platforma
+    bu project dagi xatolarni kamaytiradigan jarayon
+
+
+git       -> service (git commandalarning to'plami)
+git hub   -> joy    (web platforma)
+
+
